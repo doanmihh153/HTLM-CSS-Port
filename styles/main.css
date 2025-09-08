@@ -1,0 +1,14 @@
+/* ========== File Main CSS ========== */
+@import "base.css";
+@import "theme.css";
+@import "root.css";
+
+/* Styles - single */
+@import "./sections/header.css";
+@import "./sections/aboutMe.css";
+@import "./sections/skills.css";
+@import "./sections/projects.css";
+@import "./sections/footer.css";
+
+/* Animation - css base */
+@import "animations.css";

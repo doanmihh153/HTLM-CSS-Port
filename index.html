@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Learn - HTML CSS</title>
+    <!-- Link thẻ css vào website -->
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+    <!-- icons cho trình duyệt -->
+    <link rel="icon" href="./assets/rocket-icon.ico">
+
+    <!-- Font-Family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!------------------------------- 
+    Header
+    ----------------------------------->
+    <header>
+        <div class="container header__container">
+            <!-- Left column -->
+            <div class="header__column--left">
+                <!-- Avatar Port - Hinh anh-->
+                <div class="header__avatar"></div>
+
+                <!-- Content -> Noi dung -->
+                <div class="header__content--left">
+                    <!-- Title - tiêu đề -->
+                    <h2 class="header__title">
+                        Mihh Learning HTML & CSS
+                    </h2>
+                    <!-- Badge -> thẻ -->
+                    <div class="header__badge_container">
+                        <div class="badge">Lập trình website, mobile app</div>
+                        <div class="badge">Fullstack developer</div>
+                        <div class="badge">Thiết kế đồ họa</div>
+                    </div>
+                    <p class="header__description">
+                        Mong muốn ứng tuyển vị trí <span class="header_desciption--highlight">Junior Developer</span>
+                        trong lĩnh vực phát triển web và mobile apps.
+                    </p>
+                </div>
+            </div>
+            <!-- right -->
+            <div class="header__column--right">
+                <div class="header__title">
+                    Thông Tin Liên Hệ
+                </div>
+                <p>
+                    Liên hệ bằng Email:
+                    <span>doanmihh1533@gmail.com</span>
+                </p>
+                <p>
+                    Liên hệ bằng Điện Thoại:
+                    <span>0333904370</span>
+                </p>
+            </div>
+        </div>
+    </header>
+    <!------------------------------- 
+    Main
+    ----------------------------------->
+    <main>
+        <!------------------------------- 
+            ABOUT ME - Giới thiệu bản thân
+        ----------------------------------->
+        <section class="aboutMe__section">
+            <!-- Animation -- Hình động -->
+            <img src="./assets/rocket-icon.svg" alt="rocket-icon">
+            <img src="./assets//laptop-icon.svg" alt="laptop-icon">
+            <!-- Thẻ CONTENT -- Nội dung phần about -->
+            <div class="aboutMe__container">
+                <div class="aboutMe__content_container">
+                    <h1 class="section__title">Giới Thiệu Bản Thân</h1>
+                    <p class="section__description">
+                        Xin chào! Mình là sinh viên năm cuối trường đại học CNTT. Mình có niềm đam mê với công việc lập
+                        trình và vô cùng yêu thích việc tạo ra các trang web và mobile app hiện đại và có tính ứng dụng
+                        cao.
+                    </p>
+
+                    <div class="CTA">
+                        <a href="./assets/DoanQuangMinh-CV-2025_en.pdf" target="_blank" rel="noopener noreferrer"
+                            class="primaryButton" download="">Tải CV</a>
+                        <a href="#ProjectContainer" class="outlineButton">Xem dự án</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!------------------------------- 
+            SKILLS - Kỹ Năng
+        ----------------------------------->
+        <section class="skills__section">
+            <div class="container skills__container">
+                <!-- HEADER__SKILLS -->
+                <div class="section__header">
+                    <h1 class="section__title">Kỹ năng & chuyên môn</h1>
+                    <p>Là một nhà phát triển web mới vào nghề, mình có nền tảng vững chắc về các framework front-end như
+                        React và thư viện NextJS, và có kinh nghiệm làm việc với các công nghệ back-end như Node.js,
+                        Express, NestJS.</p>
+                </div>
+
+                <!-- GRID -- LƯỚI -->
+                <div class="skill__grid_container">
+                    <!-- grid item 1 -->
+                    <div class="skills__grid_item"></div>
+
+                    <!-- grid item 2 -->
+                    <div class="skills__grid_item">
+                        <!-- header--grid-item2 -->
+                        <div class="skills__grid_item_header">
+                            <div>
+                                <img src="./assets/check-icon.svg" alt="check-icon">
+                                <h2>Công cụ & công Nghệ</h2>
+                            </div>
+                            <p>Thành thạo nhiều công cụ lập trình web hiện đại, có kinh nghiệm xây dựng các ứng dụng web
+                                tương tác, thân thiện với người dùng và đam mê viết mã sạch, dễ bảo trì.</p>
+                        </div>
+                        <!-- LOGO ANIMATED -->
+                        <div>
+                            <!-- ROW LIST LOGO 1 -->
+                            <div class="icons__list-wrapper">
+                                <!-- list 1 -->
+                                <div class="icons-list">
+                                    <!-- ICON 1 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/C.svg" alt="C-icon">
+                                        <span>C</span>
+                                    </div>
+                                    <!-- ICON 2 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/github.svg" alt="Github-icon">
+                                        <span>Github</span>
+                                    </div>
+                                    <!-- ICON 3 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/css.svg" alt="CSS-icon">
+                                        <span>CSS</span>
+                                    </div>
+                                    <!-- ICON 4 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/java.svg" alt="java-icon">
+                                        <span>Java</span>
+                                    </div>
+                                    <!-- ICON 5 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/html.svg" alt="html-icon">
+                                        <span>HTML</span>
+                                    </div>
+                                    <!-- ICON 6 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/nextjs.svg" alt="nextjs-icon">
+                                        <span>nextjs</span>
+                                    </div>
+                                    <!-- ICON 7 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/JS.svg" alt="js-icon">
+                                        <span>Js</span>
+                                    </div>
+                                    <!-- ICON 8 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/node-js.svg" alt="node-js-icon">
+                                        <span>node-js</span>
+                                    </div>
+                                    <!-- ICON 9 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/postgresql.svg" alt="postgresql-icon">
+                                        <span>postgresql</span>
+                                    </div>
+                                    <!-- ICON 10 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/react.svg" alt="react-icon">
+                                        <span>react</span>
+                                    </div>
+                                </div>
+                                <!-- list 2 -->
+                                <div class="icons-list">
+                                    <!-- ICON 1 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/C.svg" alt="C-icon">
+                                        <span>C</span>
+                                    </div>
+                                    <!-- ICON 2 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/github.svg" alt="Github-icon">
+                                        <span>Github</span>
+                                    </div>
+                                    <!-- ICON 3 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/css.svg" alt="CSS-icon">
+                                        <span>CSS</span>
+                                    </div>
+                                    <!-- ICON 4 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/java.svg" alt="java-icon">
+                                        <span>Java</span>
+                                    </div>
+                                    <!-- ICON 5 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/html.svg" alt="html-icon">
+                                        <span>HTML</span>
+                                    </div>
+                                    <!-- ICON 6 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/nextjs.svg" alt="nextjs-icon">
+                                        <span>nextjs</span>
+                                    </div>
+                                    <!-- ICON 7 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/JS.svg" alt="js-icon">
+                                        <span>Js</span>
+                                    </div>
+                                    <!-- ICON 8 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/node-js.svg" alt="node-js-icon">
+                                        <span>node-js</span>
+                                    </div>
+                                    <!-- ICON 9 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/postgresql.svg" alt="postgresql-icon">
+                                        <span>postgresql</span>
+                                    </div>
+                                    <!-- ICON 10 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/react.svg" alt="react-icon">
+                                        <span>react</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- ROW LIST LOGO 2 -->
+                            <div class="icons__list-wrapper">
+                                <!-- list 1 -->
+                                <div class="icons-list">
+                                    <!-- ICON 1 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/C.svg" alt="C-icon">
+                                        <span>C</span>
+                                    </div>
+                                    <!-- ICON 2 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/github.svg" alt="Github-icon">
+                                        <span>Github</span>
+                                    </div>
+                                    <!-- ICON 3 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/css.svg" alt="CSS-icon">
+                                        <span>CSS</span>
+                                    </div>
+                                    <!-- ICON 4 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/java.svg" alt="java-icon">
+                                        <span>Java</span>
+                                    </div>
+                                    <!-- ICON 5 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/html.svg" alt="html-icon">
+                                        <span>HTML</span>
+                                    </div>
+                                    <!-- ICON 6 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/nextjs.svg" alt="nextjs-icon">
+                                        <span>nextjs</span>
+                                    </div>
+                                    <!-- ICON 7 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/JS.svg" alt="js-icon">
+                                        <span>Js</span>
+                                    </div>
+                                    <!-- ICON 8 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/node-js.svg" alt="node-js-icon">
+                                        <span>node-js</span>
+                                    </div>
+                                    <!-- ICON 9 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/postgresql.svg" alt="postgresql-icon">
+                                        <span>postgresql</span>
+                                    </div>
+                                    <!-- ICON 10 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/react.svg" alt="react-icon">
+                                        <span>react</span>
+                                    </div>
+                                </div>
+                                <!-- list 2 -->
+                                <div class="icons-list">
+                                    <!-- ICON 1 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/C.svg" alt="C-icon">
+                                        <span>C</span>
+                                    </div>
+                                    <!-- ICON 2 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/github.svg" alt="Github-icon">
+                                        <span>Github</span>
+                                    </div>
+                                    <!-- ICON 3 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/css.svg" alt="CSS-icon">
+                                        <span>CSS</span>
+                                    </div>
+                                    <!-- ICON 4 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/java.svg" alt="java-icon">
+                                        <span>Java</span>
+                                    </div>
+                                    <!-- ICON 5 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/html.svg" alt="html-icon">
+                                        <span>HTML</span>
+                                    </div>
+                                    <!-- ICON 6 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/nextjs.svg" alt="nextjs-icon">
+                                        <span>nextjs</span>
+                                    </div>
+                                    <!-- ICON 7 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/JS.svg" alt="js-icon">
+                                        <span>Js</span>
+                                    </div>
+                                    <!-- ICON 8 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/node-js.svg" alt="node-js-icon">
+                                        <span>node-js</span>
+                                    </div>
+                                    <!-- ICON 9 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/postgresql.svg" alt="postgresql-icon">
+                                        <span>postgresql</span>
+                                    </div>
+                                    <!-- ICON 10 -->
+                                    <div class="icons-badge">
+                                        <img src="./assets/icons/react.svg" alt="react-icon">
+                                        <span>react</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- grid item 3 -->
+                    <div class="skills__grid_item">
+                        <div class="skills__grid_item_header">
+                            <div>
+                                <img src="./assets/check-icon.svg" alt="check-icon">
+                                <h2>Kỹ năng mềm</h2>
+                            </div>
+                            <p>Kỹ năng giao tiếp, cộng tác, và giải quyết vấn đề xuất sắc, với thái độ chủ động và ham
+                                học hỏi, dễ dàng thích nghi
+                                trong môi trường làm việc nhóm năng động.</p>
+                        </div>
+                        <div class="softSkills__container">
+                            <div class="softSkills__badge">
+                                <p>Giao tiếp chuyên nghiệp</p>
+                            </div>
+                            <div class="softSkills__badge">
+                                <p>Quản lý thời gian</p>
+                            </div>
+                            <div class="softSkills__badge">
+                                <p>Đáng tin cậy</p>
+                            </div>
+                            <div class="softSkills__badge">
+                                <p>Ham học hỏi</p>
+                            </div>
+
+                            <div class="softSkills__books_icons">
+                                <img src="./assets/closed-book.svg" alt="closed-book-icon">
+                                <img src="./assets/closed-book.svg" alt="closed-book-icon">
+                                <img src="./assets/closed-book.svg" alt="closed-book-icon">
+                                <img src="./assets/closed-book.svg" alt="closed-book-icon">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- grid item 4 -->
+                    <div class="skills__grid_item"></div>
+                </div>
+            </div>
+        </section>
+
+        <!------------------------------- 
+            PROJECT - DỰ ÁN
+        ----------------------------------->
+        <section id="ProjectContainer" class="project__section">
+            <div class="container project__container">
+                <!-- HEADER PROJECT -->
+                <div class="section__header">
+                    <h1 class="section__title">Đồ Án Thực Chiến</h1>
+                    <p class="section__discription">
+                        Bộ sưu tập dự án thực tập tại trường này giúp mình củng cố và hoàn thiện những kỹ năng kỹ thuật
+                        cũng như khả năng giải
+                        quyết vấn đề một cách sáng tạo.
+                    </p>
+                </div>
+
+                <!-- CARD - PROJECTS -->
+                <div class="projects__cards_container">
+                    <!-- Project 1 -->
+                    <a href="https://github.com/doanmihh153/trello-app" target="_blank" rel="noopener noreferrer">
+                        <div class="projects__cards">
+                            <div class="projects__cards_wrapper">
+                                <img src="./assets/project.webp" alt="trello-app" class="projects__cards_img">
+                            </div>
+                            <div class="projects__cards_titles">
+                                <h4>Dự án 1</h4>
+                                <h3>Trello Website</h3>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Project 2 -->
+                    <a href="https://github.com/doanmihh153/API-TrelloApp" target="_blank" rel="noopener noreferrer">
+                        <div class="projects__cards">
+                            <div class="projects__cards_wrapper">
+                                <img src="./assets/project2.png" alt="API-trello-app" class="projects__cards_img">
+                            </div>
+                            <div class="projects__cards_titles">
+                                <h4>Dự án 2</h4>
+                                <h3>API Trello Website</h3>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Project 3 -->
+                    <a href="https://github.com/doanmihh153/tik-tok-clonne" target="_blank" rel="noopener noreferrer">
+                        <div class="projects__cards">
+                            <div class="projects__cards_wrapper">
+                                <img src="./assets/project3.jpeg" alt="Tiktok-Clone" class="projects__cards_img">
+                            </div>
+                            <div class="projects__cards_titles">
+                                <h4>Dự án 3</h4>
+                                <h3>Tik Tok Clone</h3>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Project 4 -->
+                    <a href="https://github.com/doanmihh153/social-mini-php-laravel" target="_blank"
+                        rel="noopener noreferrer">
+                        <div class="projects__cards">
+                            <div class="projects__cards_wrapper">
+                                <img src="./assets/project4.webp" alt="social-mini" class="projects__cards_img">
+                            </div>
+                            <div class="projects__cards_titles">
+                                <h4>Dự án 4</h4>
+                                <h3>Social Mini Website</h3>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Project 5 -->
+                    <a href="https://github.com/doanmihh153/go_food_app" target="_blank" rel="noopener noreferrer">
+                        <div class="projects__cards">
+                            <div class="projects__cards_wrapper">
+                                <img src="./assets/project5.png" alt="go-food-app" class="projects__cards_img">
+                            </div>
+                            <div class="projects__cards_titles">
+                                <h4>Dự án 5</h4>
+                                <h3>App GoFood</h3>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Project 6 -->
+                    <a href="https://github.com/doanmihh153/Movie-Ticket" target="_blank" rel="noopener noreferrer">
+                        <div class="projects__cards">
+                            <div class="projects__cards_wrapper">
+                                <img src="./assets/project6.jpg" alt="web-ticket-movie" class="projects__cards_img">
+                            </div>
+                            <div class="projects__cards_titles">
+                                <h4>Dự án 6</h4>
+                                <h3>FE - BE Movie Ticket</h3>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!------------------------------- 
+            FOOTER -- CHÂN TRANG
+    ----------------------------------->
+    <footer>
+        <div class="container">
+            <p>© 2025 DOAN Mihh</p>
+        </div>
+    </footer>
+</body>
+<script>
+    // Link video hưỡng dẫn
+    const link = "https://youtu.be/1lLU6Fm4sms?si=eHOdo5cSZZnVaRYv";
+    // JS console
+    console.log("====================================");
+    console.log("WEBSITE PORTFOLIO NO JS");
+    console.log("Learn, don't hide your ignorance! Everyone has to start somewhere! 👍🏼");
+    console.log("====================================");
+    console.log("Study at: ", link);
+    console.log("====================================");
+    console.log("© Mtikcode's Portfolio");
+</script>
+
+</html>

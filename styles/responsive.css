@@ -1,0 +1,153 @@
+/* Responsive CSS */
+
+/* ==============
+
+    MEDIA QUERIES
+
+=================*/
+
+/* ==============
+    DESKTOP
+=================*/
+
+@media (max-width: 1536px) {
+  /* Container */
+  container {
+    max-width: 1440px;
+  }
+
+  /* SKILL - SECTION */
+  .softSkills__badge {
+    position: static !important;
+    transform: none !important;
+  }
+
+  .softSkills__books_icons {
+    display: none;
+  }
+}
+
+@media (max-width: 1440px) {
+  /* Container */
+  container {
+    max-width: 1280px;
+  }
+}
+
+/* ==============
+    TABLET -- SMALL DESKTOP
+=================*/
+
+@media (max-width: 1280px) {
+  /* tag section */
+  section {
+    margin-top: 80px !important;
+    margin-bottom: 80px !important;
+  }
+
+  /* Container */
+  .container {
+    max-width: 1024px;
+  }
+
+  /* * Header -- các thiết bị small * */
+  .header__container {
+    flex-direction: column;
+  }
+
+  .header__column--left {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header__content--left {
+    align-items: center;
+
+    & p {
+      text-align: center;
+      max-width: 320px;
+    }
+  }
+
+  .header__column--right {
+    text-align: center;
+    align-items: center;
+  }
+}
+
+/* ==============
+    TABLET -- SMALL DESKTOP -- LANDSCAPE MODE
+=================*/
+@media (max-width: 768px) {
+  .container {
+    max-width: 640px;
+  }
+
+  /* ========= ABOUT ME ========= */
+  .aboutMe__section {
+    margin: 80px auto;
+
+    & img {
+      display: none;
+    }
+  }
+
+  /* ========= SKILLS - SECTION ========= */
+  .skill__grid_container {
+    grid-template-columns: minmax(200px, 1fr);
+    grid-template-rows: repeat(4, minmax(280px, auto));
+    grid-auto-rows: minmax(280px, auto);
+    gap: 24px;
+  }
+
+  & .skills__grid_item {
+    padding: 16px 16px;
+    grid-column: span 1 !important;
+    grid-row: span 1 !important;
+  }
+}
+
+/* ==============
+    Phone
+=================*/
+
+@media (max-width: 640px) {
+  /* Thay đổi font-size khi xuống phone */
+  :root {
+    font-size: 0.85rem;
+  }
+
+  .container {
+    max-width: 475px;
+    padding: 0 1rem;
+  }
+
+  header {
+    margin-top: 20px;
+  }
+
+  .header__badge_container {
+    flex-direction: column;
+  }
+
+  /* ========= ABOUT ME ========= */
+  .aboutMe__container {
+    width: 90%;
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  .aboutMe__content_container {
+    border-radius: 8px;
+  }
+
+  .section__title {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  /* ========= Footer ========= */
+  footer {
+    padding: 8px 0;
+  }
+}
